@@ -33,8 +33,8 @@ java {
     toolchain.languageVersion = JavaLanguageVersion.of(27)
 }
 
-tasks.withType(JavaCompile).configureEach {
-    options.release = 25
+tasks.withType<JavaCompile>().configureEach {
+    options.release.set(25)
 }
 
 tasks {
@@ -46,4 +46,3 @@ tasks {
         jvmArgs("-Xms2G", "-Xmx2G")
     }
 }
-

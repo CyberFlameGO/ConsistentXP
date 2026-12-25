@@ -12,7 +12,7 @@ repositories {
 
 dependencies {
     compileOnly(libs.paper.api)
-    compileOnly("me.clip:placeholderapi:2.11.6")
+    compileOnly("me.clip:placeholderapi:2.12.3")
     testImplementation(platform(libs.junit.bom))
     testImplementation(libs.junit.jupiter)
     testRuntimeOnly(libs.junit.platform.launcher)
@@ -22,7 +22,7 @@ paperPluginYaml {
     main = "net.cyberflame.consistentxp.ConsistentXP"
     bootstrapper = "net.cyberflame.consistentxp.ConsistentXPBootstrap"
     loader = "net.cyberflame.consistentxp.ConsistentXPLoader"
-    apiVersion = "26.3"
+    apiVersion = "26.4"
 
     authors.addAll("CyberFlame")
     website = "https://cyberfla.me/"

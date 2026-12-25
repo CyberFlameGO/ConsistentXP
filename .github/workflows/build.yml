@@ -36,7 +36,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Build with Gradle
-        run: ./gradlew build --no-daemon
+        run: ./gradlew build --no-daemon -Porg.gradle.java.installations.paths="$JAVA_HOME"
 
       - name: Attest build provenance
         uses: actions/attest@v4
